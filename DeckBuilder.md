@@ -3,7 +3,7 @@
 ## About Cards:
 There are 3 types of cards: Minion, Spell, Weapon. Each type has different properties
 
-### Minion
+### [Minion] (http://hydra-media.cursecdn.com/hearthstone.gamepedia.com/4/47/Ragnaros_the_Firelord%28503%29.png)
 * Mana Cost
 * Card text
 * Attack Value
@@ -12,14 +12,14 @@ There are 3 types of cards: Minion, Spell, Weapon. Each type has different prope
 * Card image
 * Card flavor
 
-### Spell
+### [Spell] (http://hydra-media.cursecdn.com/hearthstone.gamepedia.com/6/67/Mind_Control%28401%29.png)
 * Mana Cost
 * Card text
 * Card rarity
 * Card image
 * Card flavor
 
-### Weapon
+### [Weapon] (http://hydra-media.cursecdn.com/hearthstone.gamepedia.com/f/ff/Death%27s_Bite%287734%29.png)
 * Mana Cost
 * Card text
 * Attack Value

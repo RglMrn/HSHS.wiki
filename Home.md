@@ -3,5 +3,5 @@
 App for deckbuilding and simulating opening hands
 
 ## Modes
-### DeckBuilder
+### [DeckBuilder](DeckBuilder)
 ### Hand Simulator

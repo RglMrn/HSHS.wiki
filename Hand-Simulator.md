@@ -16,7 +16,7 @@ When you decide to mulligan the selected cards will go back to your deck and you
 **Coin**: You can mulligan **any or all** of your 4 cards
 
 **Example**  
-I'm the player with the **play** and my initial draw phase consists of:[Starting hand](http://imgur.com/e4ftNpY)  
+I'm the player with the **play** and my initial draw phase consists of: [Starting hand](http://imgur.com/e4ftNpY)  
 Holy Nova - Power Word: Shield - Northshire Cleric
 
 I replace Holy Nova and Power Word: Shield: [Mulligan](http://imgur.com/qbqlsn2)    

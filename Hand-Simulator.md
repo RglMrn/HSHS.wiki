@@ -16,14 +16,14 @@ When you decide to mulligan the selected cards will go back to your deck and you
 **Coin**: You can mulligan **any or all** of your 4 cards
 
 **Example**  
-I'm the player with the **play** and my initial draw phase consists of:  
-[Starting hand](http://imgur.com/e4ftNpY) Holy Nova - Power Word: Shield - Northshire Cleric
+I'm the player with the **play** and my initial draw phase consists of:[Starting hand](http://imgur.com/e4ftNpY)  
+Holy Nova - Power Word: Shield - Northshire Cleric
 
-I replace Holy Nova and Power Word: Shield:  
-[Mulligan](http://imgur.com/qbqlsn2) ~~Holy Nova~~ - ~~Power Word: Shield~~ - Northshire Cleric
+I replace Holy Nova and Power Word: Shield: [Mulligan](http://imgur.com/qbqlsn2)    
+~~Holy Nova~~ - ~~Power Word: Shield~~ - Northshire Cleric
 
-I draw 2 cards and get:  
-[After Mulligan](http://imgur.com/6cfzOXV) Silence - Cabal Shadow Priest - Northshire Cleric
+I draw 2 cards and get: [After Mulligan](http://imgur.com/6cfzOXV)  
+Silence - Cabal Shadow Priest - Northshire Cleric
 
 ## Beginning of Turn Draw
 At the beginning of each turn the player draws 1 card from their deck. The only difference between the **play** and the **coin** happens during the first turn of each player.  

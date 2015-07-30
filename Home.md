@@ -1,6 +1,6 @@
 # HearthStone Hand Sim
 
-App for deck building and simulating opening hands
+Deck building and opening hand simulator for the theorycrafter in you.
 
 ## Modes
 ### [Deck Builder](Deck-Builder)
